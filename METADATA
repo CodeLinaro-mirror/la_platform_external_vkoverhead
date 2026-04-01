@@ -1,16 +1,20 @@
-name: "vkoverhead"
-description:
-    "vkoverhead is a tool for evaluating CPU-based overhead of Vulkan drivers. "
-    "It was inspired heavily by drawoverhead from piglit."
+# This project was upgraded with external_updater.
+# Usage: tools/external_updater/updater.sh update external/vkoverhead
+# For more info, check https://cs.android.com/android/platform/superproject/main/+/main:tools/external_updater/README.md
 
+name: "vkoverhead"
+description: "vkoverhead is a tool for evaluating CPU-based overhead of Vulkan drivers. It was inspired heavily by drawoverhead from piglit."
 third_party {
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2026
+    month: 4
+    day: 1
+  }
   identifier {
     type: "Git"
     value: "https://github.com/zmike/vkoverhead"
+    version: "094789a1e6125031952b9d00f55f7579196dba32"
     primary_source: true
-    version: "87463657887ef3e95f1e9550aa4994582f51a21c"
   }
-  version: "87463657887ef3e95f1e9550aa4994582f51a21c"
-  last_upgrade_date { year: 2025 month: 11 day: 6 }
-  license_type: NOTICE
 }
